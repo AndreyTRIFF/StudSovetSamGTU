@@ -1,0 +1,2 @@
+python-telegram-bot==13.15  # Версия telebot (проверьте вашу, если отличается)
+python-dotenv==1.0.0  # Для загрузки .env
